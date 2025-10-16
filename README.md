@@ -1,1 +1,1 @@
-Project docs
+Advanced Git practice project
